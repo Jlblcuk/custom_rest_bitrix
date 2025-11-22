@@ -1,0 +1,8 @@
+/vendor
+/test
+/.idea
+composer.lock
+
+
+*.log
+.DS_Store
